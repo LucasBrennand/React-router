@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Blue Shirt",
+    "price": "20.00",
+    "description": "Classic blue casual shirt, perfect for everyday wear.",
+    "image": "https://images.pexels.com/photos/10054133/pexels-photo-10054133.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Red Shirt",
+    "price": "22.00",
+    "description": "Bright red shirt to stand out in any crowd.",
+    "image": "https://images.pexels.com/photos/10054132/pexels-photo-10054132.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Black Jeans",
+    "price": "45.00",
+    "description": "Slim fit black jeans, stylish and versatile.",
+    "image": "https://images.pexels.com/photos/838665/pexels-photo-838665.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "White T-Shirt",
+    "price": "15.00",
+    "description": "Simple white tee, comfortable for daily use.",
+    "image": "https://images.pexels.com/photos/10054130/pexels-photo-10054130.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Sneakers",
+    "price": "60.00",
+    "description": "Sporty sneakers for running or casual outfits.",
+    "image": "https://cdn.pixabay.com/photo/2020/07/18/12/46/sneakers-5408674_1280.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Leather Jacket",
+    "price": "120.00",
+    "description": "Stylish leather jacket for cool evenings.",
+    "image": "https://images.pexels.com/photos/10054135/pexels-photo-10054135.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Gray Hoodie",
+    "price": "40.00",
+    "description": "Cozy gray hoodie for relaxed days.",
+    "image": "https://images.pexels.com/photos/10054134/pexels-photo-10054134.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Denim Jacket",
+    "price": "85.00",
+    "description": "Denim jacket with classic fit.",
+    "image": "https://images.pexels.com/photos/10054136/pexels-photo-10054136.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Cargo Shorts",
+    "price": "30.00",
+    "description": "Casual cargo shorts with multiple pockets.",
+    "image": "https://images.pexels.com/photos/10054138/pexels-photo-10054138.jpeg"
+  },
+  {
+    "id": 10,
+    "name": "Sport Watch",
+    "price": "80.00",
+    "description": "Durable sports watch with digital display.",
+    "image": "https://images.pexels.com/photos/10054139/pexels-photo-10054139.jpeg"
+  },
+  {
+    "id": 11,
+    "name": "Baseball Cap",
+    "price": "15.00",
+    "description": "Classic baseball cap to shade your eyes.",
+    "image": "https://images.pexels.com/photos/10054140/pexels-photo-10054140.jpeg"
+  },
+  {
+    "id": 12,
+    "name": "Sunglasses",
+    "price": "30.00",
+    "description": "Protective sunglasses with UV filter.",
+    "image": "https://images.pexels.com/photos/10054141/pexels-photo-10054141.jpeg"
+  },
+  {
+    "id": 13,
+    "name": "Travel Backpack",
+    "price": "55.00",
+    "description": "Large capacity backpack for travel or daily use.",
+    "image": "https://images.pexels.com/photos/10054142/pexels-photo-10054142.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "Running Shorts",
+    "price": "25.00",
+    "description": "Lightweight running shorts for workouts.",
+    "image": "https://images.pexels.com/photos/10054143/pexels-photo-10054143.jpeg"
+  },
+  {
+    "id": 15,
+    "name": "Pattern Dress Shirt",
+    "price": "35.00",
+    "description": "Dress shirt with subtle pattern for smart looks.",
+    "image": "https://images.pexels.com/photos/10054144/pexels-photo-10054144.jpeg"
+  },
+  {
+    "id": 16,
+    "name": "Beige Pants",
+    "price": "50.00",
+    "description": "Casual beige pants perfect for spring.",
+    "image": "https://images.pexels.com/photos/10054145/pexels-photo-10054145.jpeg"
+  },
+  {
+    "id": 17,
+    "name": "Graphic Tee",
+    "price": "18.00",
+    "description": "Cool graphic tee with bold print.",
+    "image": "https://images.pexels.com/photos/10054146/pexels-photo-10054146.jpeg"
+  },
+  {
+    "id": 18,
+    "name": "Black Belt",
+    "price": "20.00",
+    "description": "Leather belt that matches many outfits.",
+    "image": "https://images.pexels.com/photos/10054147/pexels-photo-10054147.jpeg"
+  },
+  {
+    "id": 19,
+    "name": "Casual Watch",
+    "price": "55.00",
+    "description": "Simple casual watch with analog face.",
+    "image": "https://images.pexels.com/photos/10054148/pexels-photo-10054148.jpeg"
+  },
+  {
+    "id": 20,
+    "name": "Classic Hoodie",
+    "price": "45.00",
+    "description": "Classic hoodie — comfy and warm.",
+    "image": "https://images.pexels.com/photos/10054149/pexels-photo-10054149.jpeg"
+  }
+]
